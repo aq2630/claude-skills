@@ -126,7 +126,7 @@ print(f"\rframes done ({n})      ")
 
 # ---------- audio: voice + sound effects ----------
 out = Path(a.out) if a.out else proj / "reel.mp4"
-cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(silent)]
+cmd = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(silent)]
 chains, labels, idx = [], [], 1
 if reel.get("audio"):
     cmd += ["-i", str(proj / reel["audio"])]
@@ -142,10 +142,10 @@ if events:
 if labels:
     mix = f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0:duration=longest,alimiter=limit=0.89:level=0[a]"
     cmd += ["-filter_complex", ";".join(chains + [mix]), "-map", "0:v", "-map", "[a]",
-            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{duration:.3f}"]
+            "-c:v", "copy", "-c:a", "aac", "-aac_coder", "fast", "-b:a", "192k", "-ar", "48000", "-t", f"{duration:.3f}"]
 else:
     cmd += ["-c:v", "copy"]
 cmd += ["-movflags", "+faststart", str(out)]
-subprocess.run(cmd, check=True)
+subprocess.run(cmd, check=True, stdin=subprocess.DEVNULL, timeout=300)
 shutil.rmtree(tmp, ignore_errors=True)
 print(f"Done: {out}  ({duration:.1f}s, {fps} fps)")
