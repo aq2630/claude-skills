@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>reel</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="wrap"><div id="stage">
+  <div id="bg"><div class="blob"></div><div class="blob"></div></div>
+  <!-- <div id="handle">@yourname</div> -->
+
+  <!-- SCENES: data-start / data-end are seconds on the reel timeline.
+       Items inside use data-at (seconds after the scene starts), data-in, data-dur. See SKILL.md for the full list. -->
+
+  <section class="scene" data-start="0" data-end="3">
+    <div class="kicker" data-in="fade">Example</div>
+    <h1 class="title" data-in="rise" data-at="0.2">One idea in.<br><span class="hl">A reel out.</span></h1>
+  </section>
+
+  <section class="scene" data-start="3" data-end="6.5" data-tr="slide" data-sfx="whoosh">
+    <div class="step" data-in="left" data-at="0.2" data-sfx="pop"><b>1</b>Write the idea</div>
+    <div class="step" data-in="left" data-at="1.0" data-sfx="pop"><b>2</b>Claude writes the scenes</div>
+    <div class="step" data-in="left" data-at="1.8" data-sfx="pop"><b>3</b>Render on your PC</div>
+  </section>
+
+  <section class="scene" data-start="6.5" data-end="9" data-tr="zoom">
+    <div class="num hl" data-count="100" data-cdur="1.5" data-suffix="%" data-in="pop">0</div>
+    <p class="body" data-in="fade" data-at="0.4">made in code</p>
+  </section>
+
+  <div id="captions"></div>
+</div></div>
+
+<script src="words.js" onerror="void 0"></script>
+<script>
+window.REEL = {
+  theme: 'purple',   // purple | paper | candy | midnight
+  audio: null,       // e.g. 'voice.mp3' (same folder)
+  fps: 30,
+  // duration: 9,    // default = end of the last scene
+  draw: {},          // custom canvas animations: name: (ctx, t, w, h) => {}
+};
+</script>
+<script src="engine.js"></script>
+</body>
+</html>

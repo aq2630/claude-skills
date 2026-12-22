@@ -4,6 +4,7 @@ Small tools I built for my own work with Claude Code. Free to use.
 
 | Tool | What it does |
 |---|---|
+| [animated-reels](animated-reels/) | One idea in, an animated reel out. Claude writes the script, builds every scene in code, times it to your voice and renders the MP4 on your computer. No video AI, no credits. |
 | [supabase-security-check](supabase-security-check/) | A Claude Code skill that checks a Supabase app for the leaks AI-built apps keep shipping: tables without RLS, open policies, and the service role key in browser code. |
 | [voice2prompt](voice2prompt/) | Talk instead of typing your prompts. A voice note becomes text on your clipboard, on your own computer, offline. |
 
