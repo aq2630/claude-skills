@@ -7,7 +7,7 @@ Claude writes the script, builds every scene in code, times the scenes and capti
 ## What you need
 - [Claude Code](https://claude.com/claude-code)
 - A computer with Chrome or Edge
-- Python and ffmpeg. If you don't have them, Claude installs them for you the first time.
+- Python and ffmpeg. If you don't have them, Claude shows you the command and asks before it installs anything.
 
 ## Install (1 minute)
 

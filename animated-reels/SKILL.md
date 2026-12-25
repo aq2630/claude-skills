@@ -11,7 +11,7 @@ The folder this file is in is `SKILL_DIR`. Scripts: `SKILL_DIR/scripts/`. Templa
 
 ## 0. Check the tools (first time only)
 
-Run `python -c "import playwright"` and `ffmpeg -version`. If something is missing, install it for the user and tell them what you are doing in one line:
+Run `python -c "import playwright"` and `ffmpeg -version`. If something is missing, tell the user what it is and why it is needed, show the command, and **ask before you install anything**:
 
 - `pip install playwright` (it renders with the user's Chrome or Edge; if neither exists, `python -m playwright install chromium`)
 - ffmpeg: Windows `winget install Gyan.FFmpeg`, Mac `brew install ffmpeg`, Linux `sudo apt install ffmpeg`
