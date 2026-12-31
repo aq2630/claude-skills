@@ -47,7 +47,7 @@ STEP 4: CHECK YOUR OWN WORK
 Before you give me the file, check it like a strict developer: phone view, contact links, spelling, and every fact against my answers. Fix what is wrong. Then tell me in simple words:
 1. What you checked by reading the code, and what you could not test. Don't say you tested it on a phone. Ask me to open it on mine and tap every button.
 2. The list "Ask the owner".
-3. How to put it online: put index.html in a new folder (with my photos), open app.netlify.com/drop, drag the folder onto the page (this step needs a computer), and sign up free to keep the website.
+3. How to put it online: put index.html in a new folder (with my photos), open app.netlify.com/drop, drag the folder onto the page (this step needs a computer), sign up free to keep the website, and click "Make public" (a new website starts as private).
 
 After that, I will ask for changes in normal words. Change only what I ask for, and always give me the complete file again.
 

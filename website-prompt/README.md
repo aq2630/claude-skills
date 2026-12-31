@@ -12,6 +12,10 @@ One prompt that makes Claude ask you simple questions first and then build a one
 5. Download the file. The name must be `index.html`.
 6. Want a change? Say it in normal words: "make the button bigger", "use dark green".
 
+**No file to download?** In Claude, open Settings > Capabilities and turn on "Code execution and file creation" (it can also be called "Create and edit files"). Then write: "give me the website as a file called index.html".
+
+**Free plan:** file creation is included, but your messages are limited. If Claude says you reached the limit, come back later and continue in the same chat.
+
 ## 2. Put it online
 1. Make a new folder and put `index.html` in it (with your photos, if you have any).
 2. Open [app.netlify.com/drop](https://app.netlify.com/drop) and drag the **folder** onto the page.
