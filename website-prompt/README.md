@@ -16,7 +16,8 @@ One prompt that makes Claude ask you simple questions first and then build a one
 1. Make a new folder and put `index.html` in it (with your photos, if you have any).
 2. Open [app.netlify.com/drop](https://app.netlify.com/drop) and drag the **folder** onto the page.
 3. Sign up free to keep the website.
-4. Open the link on your phone.
+4. Click **Make public**. A new website starts as private, so only you can see it.
+5. Open the link on your phone.
 
 ## 3. Check it like a developer
 - [ ] **Phone:** nothing is cut off, and the text is easy to read.
@@ -26,7 +27,7 @@ One prompt that makes Claude ask you simple questions first and then build a one
 - [ ] **Spelling:** the business name, letter by letter.
 
 ## 4. If you want to do this for clients
-**Find them:** search Google Maps for one kind of business in one area ("barber", "bakery", "plumber"). Open the ones with many reviews and no website button. Search their name too, because some have a website that is not on Maps.
+**Find them:** search Google Maps for one kind of business in one area ("barber", "bakery", "plumber"). Open the ones with many reviews and no website button. Search their name too, because some have a website that is not on Maps. In big cities most shops already have one, so try smaller places and other kinds of business too.
 
 **Make a sample first.** Only use facts, never their photos or reviews. Keep the line "Sample design, not the official website" until they say yes.
 
